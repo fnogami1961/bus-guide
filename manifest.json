@@ -1,0 +1,26 @@
+{
+  "name": "幸町三丁目交差点 バス案内",
+  "short_name": "幸町バス案内",
+  "description": "国際興業バス「幸町三丁目交差点（停留所ID：00020165）」朝13系統の定刻時刻・公式接近情報・時刻表案内アプリ",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#091322",
+  "theme_color": "#091322",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
